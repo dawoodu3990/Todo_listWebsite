@@ -7,7 +7,7 @@ Users can create tasks, set deadlines, track countdowns, and receive personalize
 
 https://todo-listwebsite-6lx4.onrender.com
 
-online host by reader.com
+online host by Render.com
 
 -- important note, Daydial is still a work in progress. I plan to purchase a domain  I also have many more features and improvements planned for the future!!!!!!!!!  many more thing to do still
 
