@@ -4,9 +4,13 @@ Daydial is a full-stack task management web application designed to help users s
 
 Users can create tasks, set deadlines, track countdowns, and receive personalized reminders through email and browser notifications. Daydial also integrates with Google Calendar to keep tasks and events organized in one place.
 
+
+-- important note, Daydial is still a work in progress. I plan to purchase a domain and host it online so that anyone can access and use it as a standalone website. I also have many more features and improvements planned for the future!!!!!!!!!
+
+
 ## Why I Built Daydial
 
-I wanted to create a task management application that does more than simply store a to-do list. My goal was to build something that actively helps users manage their time by reminding them of upcoming deadlines and making it easier to visualize their schedules.
+I wanted to create Daydial because, as someone who struggles to remember everything on busy days, I often find it difficult to keep track of tasks and deadlines. I wanted to build something that would help me stay organized while also solving a problem that many other people face. My goal was to create an application that makes everyday life a little easier by helping people manage their time, remember important tasks, and feel less overwhelmed by their busy schedules.
 
 ## Features
 
@@ -99,6 +103,8 @@ For production deployment, configure a PostgreSQL database, HTTPS, email credent
 - Recurring tasks
 - Productivity statistics
 - Collaborative task management
+
+
 
 ## Author
 
