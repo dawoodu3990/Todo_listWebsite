@@ -7,7 +7,9 @@ Users can create tasks, set deadlines, track countdowns, and receive personalize
 
 https://todo-listwebsite-6lx4.onrender.com
 
--- important note, Daydial is still a work in progress. I plan to purchase a domain and host it online so that anyone can access and use it as a standalone website. I also have many more features and improvements planned for the future!!!!!!!!!  many more thing to do still
+online host by reader.com
+
+-- important note, Daydial is still a work in progress. I plan to purchase a domain  I also have many more features and improvements planned for the future!!!!!!!!!  many more thing to do still
 
 
 ## Why I Built Daydial
